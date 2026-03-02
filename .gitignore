@@ -1,0 +1,11 @@
+# Binários e arquivos compilados
+*.exe
+*.obj
+*.ilk
+*.pdb
+
+# IDE / Editor
+.vscode/
+
+# Outros
+vc140.pdb
